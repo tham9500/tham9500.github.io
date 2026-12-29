@@ -803,6 +803,10 @@ section .title::before {
 .proj-toggle {
   font-family: inherit;
 }
+.proj-toggle[aria-expanded="true"] .more,
+.proj-toggle[aria-expanded="false"] .less {
+  display: none;
+}
 
 /* activity / teams section styling */
 .teams {

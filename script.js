@@ -106,7 +106,6 @@ document.addEventListener("DOMContentLoaded", function () {
     projToggle.addEventListener("click", function () {
       var expanded = grid.classList.toggle("expanded");
       projToggle.setAttribute("aria-expanded", expanded ? "true" : "false");
-      projToggle.textContent = expanded ? "Show less" : "Show all projects (+5)";
     });
   }
 });
