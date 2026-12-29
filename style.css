@@ -1,5 +1,5 @@
 /* import google fonts */
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Sora:wght@500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Sora:wght@500;600;700;800&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap");
 
 :root {
   --bg: #0a0a12;
@@ -33,7 +33,7 @@ html {
 body {
   background: var(--bg);
   color: var(--text);
-  font-family: "Poppins", sans-serif;
+  font-family: "Poppins", "IBM Plex Sans Thai", sans-serif;
   overflow-x: hidden;
 }
 
@@ -67,7 +67,7 @@ section .title {
   text-align: center;
   font-size: clamp(30px, 5vw, 44px);
   font-weight: 700;
-  font-family: "Sora", sans-serif;
+  font-family: "Sora", "IBM Plex Sans Thai", sans-serif;
   margin-bottom: 16px;
   padding-bottom: 22px;
   background: var(--grad);
@@ -151,7 +151,7 @@ section .title::before {
   width: 100%;
   z-index: 999;
   padding: 22px 0;
-  font-family: "Sora", sans-serif;
+  font-family: "Sora", "IBM Plex Sans Thai", sans-serif;
   transition: all 0.4s ease;
 }
 .navbar.sticky {
@@ -207,6 +207,59 @@ section .title::before {
   width: 100%;
 }
 
+/* language toggle */
+.navbar .menu {
+  margin-left: auto;
+}
+.lang-toggle {
+  position: relative;
+  z-index: 999; /* stays above the open mobile menu */
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 72px;
+  height: 32px;
+  margin-left: 40px;
+  padding: 0 3px;
+  border: 1px solid var(--border);
+  border-radius: 50px;
+  background: var(--card);
+  color: var(--muted);
+  font: 600 12px/30px "Sora", sans-serif;
+  cursor: pointer;
+}
+.lang-toggle:hover {
+  border-color: rgba(139, 92, 246, 0.45);
+}
+.lang-toggle::before {
+  content: "";
+  position: absolute;
+  inset: 3px auto 3px 3px;
+  width: calc(50% - 3px);
+  border-radius: inherit;
+  background: #7c3aed;
+  outline: 1px solid transparent; /* high-contrast mode drops the background and shows this instead */
+  transition: transform 0.3s ease;
+}
+.lang-toggle::after {
+  content: "";
+  position: absolute;
+  inset: -9px 0; /* 48px touch target */
+}
+.lang-toggle span {
+  position: relative;
+}
+html[lang="en"] .lang-toggle span:first-child,
+html[lang="th"] .lang-toggle span:last-child {
+  color: #fff;
+}
+html[lang="th"] .lang-toggle::before {
+  transform: translateX(100%);
+}
+.lang-toggle:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
 /* menu btn styling */
 .menu-btn {
   color: #fff;
@@ -249,7 +302,7 @@ section .title::before {
   height: 100vh;
   min-height: 600px;
   color: #fff;
-  font-family: "Sora", sans-serif;
+  font-family: "Sora", "IBM Plex Sans Thai", sans-serif;
   overflow: hidden;
 }
 .hero-bg {
@@ -280,11 +333,15 @@ section .title::before {
   font-weight: 400;
   color: var(--muted);
 }
+html[lang="th"] .home .home-content .text-1 {
+  font-weight: 500; /* Sora has no 400, so English already renders at 500 */
+}
 .home .home-content .text-2 {
   font-size: clamp(46px, 8vw, 82px);
   font-weight: 800;
   line-height: 1.05;
-  margin: 6px 0;
+  margin: 6px 0 calc(6px - 0.15em);
+  padding-bottom: 0.15em; /* background-clip: text paints only inside the box; room for the "g" */
   background: linear-gradient(135deg, #fff 35%, #c4b5fd 70%, #f9a8d4);
   -webkit-background-clip: text;
   background-clip: text;
@@ -294,7 +351,7 @@ section .title::before {
   font-size: clamp(16px, 4vw, 32px);
   font-weight: 600;
 }
-.home .home-content .text-3 span {
+.home .home-content .text-3 span:not([data-i18n]) {
   background: var(--grad);
   -webkit-background-clip: text;
   background-clip: text;
@@ -302,7 +359,7 @@ section .title::before {
   font-weight: 700;
 }
 .hero-sub {
-  font-family: "Poppins", sans-serif;
+  font-family: "Poppins", "IBM Plex Sans Thai", sans-serif;
   color: var(--muted);
   max-width: 560px;
   margin: 22px 0 8px;
@@ -389,9 +446,9 @@ section .title::before {
   font-size: 18px;
   font-weight: 600;
   margin-bottom: 14px;
-  font-family: "Sora", sans-serif;
+  font-family: "Sora", "IBM Plex Sans Thai", sans-serif;
 }
-.about .about-content .right .text span {
+.about .about-content .right .text span:not([data-i18n]) {
   background: var(--grad);
   -webkit-background-clip: text;
   background-clip: text;
@@ -401,6 +458,10 @@ section .title::before {
   color: var(--muted);
   line-height: 1.8;
   text-align: justify;
+}
+/* Thai has no spaces between words: justify only stretches the few gaps there are */
+html[lang="th"] .about .about-content .right p {
+  text-align: start;
 }
 .about-stats {
   display: flex;
@@ -415,7 +476,7 @@ section .title::before {
 .about-stats .num {
   font-size: 34px;
   font-weight: 800;
-  font-family: "Sora", sans-serif;
+  font-family: "Sora", "IBM Plex Sans Thai", sans-serif;
   background: var(--grad);
   -webkit-background-clip: text;
   background-clip: text;
@@ -480,7 +541,7 @@ section .title::before {
   font-size: 22px;
   font-weight: 600;
   margin: 16px 0 10px;
-  font-family: "Sora", sans-serif;
+  font-family: "Sora", "IBM Plex Sans Thai", sans-serif;
 }
 .services .serv-content .card p {
   color: var(--muted);
@@ -549,10 +610,13 @@ section .title::before {
   margin-bottom: 10px;
 }
 .edu-card h3 {
-  font-family: "Sora", sans-serif;
+  font-family: "Sora", "IBM Plex Sans Thai", sans-serif;
   font-size: 21px;
   font-weight: 600;
   margin-bottom: 6px;
+}
+html[lang="th"] :is(.edu-card h3, .teams .card .text) {
+  line-height: 1.6; /* English and Thai titles sit side by side: same row height keeps the cards level */
 }
 .edu-school {
   display: block;
@@ -582,7 +646,7 @@ section .title::before {
   width: calc(50% - 25px);
 }
 .skills .skills-content h2 {
-  font-family: "Sora", sans-serif;
+  font-family: "Sora", "IBM Plex Sans Thai", sans-serif;
   font-size: 24px;
   margin-bottom: 28px;
 }
@@ -629,7 +693,7 @@ section .title::before {
 .tl-item h4 {
   font-size: 18px;
   font-weight: 600;
-  font-family: "Sora", sans-serif;
+  font-family: "Sora", "IBM Plex Sans Thai", sans-serif;
 }
 .tl-role {
   display: block;
@@ -756,7 +820,7 @@ section .title::before {
   color: #fff;
 }
 .proj-card h3 {
-  font-family: "Sora", sans-serif;
+  font-family: "Sora", "IBM Plex Sans Thai", sans-serif;
   font-size: 20px;
   font-weight: 600;
   margin-bottom: 10px;
@@ -802,6 +866,10 @@ section .title::before {
 .proj-toggle {
   font-family: inherit;
 }
+.proj-toggle[aria-expanded="true"] .more,
+.proj-toggle[aria-expanded="false"] .less {
+  display: none;
+}
 
 /* activity / teams section styling */
 .teams {
@@ -834,7 +902,7 @@ section .title::before {
   font-size: 21px;
   font-weight: 600;
   margin: 18px 0 10px;
-  font-family: "Sora", sans-serif;
+  font-family: "Sora", "IBM Plex Sans Thai", sans-serif;
   color: var(--text);
 }
 .teams .carousel .card p {
@@ -899,7 +967,7 @@ footer {
   padding: 36px 23px;
   color: var(--muted);
   text-align: center;
-  font-family: "Poppins", sans-serif;
+  font-family: "Poppins", "IBM Plex Sans Thai", sans-serif;
 }
 .footer-social {
   display: flex;
@@ -934,6 +1002,12 @@ footer span a {
 
 /* responsive media query start */
 @media (max-width: 1104px) {
+  .navbar .menu li a {
+    margin-left: 16px;
+  }
+  .lang-toggle {
+    margin-left: 24px;
+  }
   .photo-frame img {
     max-width: 300px;
   }
@@ -952,6 +1026,11 @@ footer span a {
   .menu-btn {
     display: block;
     z-index: 999;
+    width: 0.875em; /* bars and X differ in width; keeps the toggle still */
+    text-align: right;
+  }
+  .lang-toggle {
+    margin: 0 20px 0 auto;
   }
   .menu-btn i.active:before {
     content: "\f00d";
@@ -978,6 +1057,7 @@ footer span a {
     display: inline-block;
     margin: 18px 0;
     font-size: 24px;
+    line-height: 30px; /* Thai glyphs are taller; keeps the 7th link on a short phone */
   }
   .about .about-content {
     flex-direction: column;
@@ -987,7 +1067,8 @@ footer span a {
   .about .about-content .right {
     width: 100%;
   }
-  .about .about-content .right p {
+  .about .about-content .right p,
+  html[lang="th"] .about .about-content .right p {
     text-align: center;
   }
   .about-stats {
@@ -1014,6 +1095,9 @@ footer span a {
   .btn {
     flex: 1;
     text-align: center;
+  }
+  html[lang="th"] .hero-cta .btn {
+    padding-inline: 16px;
   }
 }
 

@@ -24,18 +24,19 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=2">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
         integrity="sha384-t1nt8BQoYMLFN5p42tRAtuAAFQaCQODekUVeKKZrEnEyp4H2R0RHFz0KWpmj7i8g" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
         integrity="sha384-kcNNzf7wI8//ZkNUaDd5JwxLoFaBgkj9Z4O4NwtuX9Lkmsz0HoITOxJsGkYxDuyG" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script defer blocking="render" src="i18n.js"></script>
     <script defer src="https://code.jquery.com/jquery-3.7.1.min.js"
         integrity="sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs" crossorigin="anonymous"></script>
     <script defer src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.11/typed.min.js"
         integrity="sha384-rgsT4FYZdXZfWuuDUh3PpG09BhGWXRr76/rvHul8JR9phRu9QnHlrsahNGWQ5Mzi" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
     <script defer src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"
         integrity="sha384-l/y5WJTphApmSlx76Ev6k4G3zxu/+19CVvn9OTKI7gs4Yu5Hm8mjpdtdr5oyhnNo" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <script defer src="script.js"></script>
+    <script defer src="script.js?v=2"></script>
 </head>
 <body>
     <div class="scroll-up-btn">
@@ -45,14 +46,15 @@
         <div class="max-width">
             <div class="logo"><a href="#">Tham<span>.</span></a></div>
             <ul class="menu">
-                <li><a href="#home" class="menu-btn">Home</a></li>
-                <li><a href="#about" class="menu-btn">About</a></li>
-                <li><a href="#education" class="menu-btn">Education</a></li>
-                <li><a href="#services" class="menu-btn">What I Do</a></li>
-                <li><a href="#skills" class="menu-btn">Experience</a></li>
-                <li><a href="#projects" class="menu-btn">Projects</a></li>
-                <li><a href="#teams" class="menu-btn">Activity</a></li>
+                <li><a href="#home" data-i18n="nav.home">Home</a></li>
+                <li><a href="#about" data-i18n="nav.about">About</a></li>
+                <li><a href="#education" data-i18n="nav.edu">Education</a></li>
+                <li><a href="#services" data-i18n="nav.serv">What I Do</a></li>
+                <li><a href="#skills" data-i18n="nav.exp">Experience</a></li>
+                <li><a href="#projects" data-i18n="nav.proj">Projects</a></li>
+                <li><a href="#teams" data-i18n="nav.act">Activity</a></li>
             </ul>
+            <button class="lang-toggle" type="button" role="switch" aria-checked="false" aria-label="EN / TH Thai language" data-i18n="nav.lang@aria-label"><span>EN</span><span>TH</span></button>
             <div class="menu-btn">
                 <i class="fas fa-bars"></i>
             </div>
@@ -64,28 +66,28 @@
         <div class="hero-bg"></div>
         <div class="max-width">
             <div class="home-content reveal">
-                <div class="text-1">Hello, my name is</div>
+                <div class="text-1" data-i18n="hero.hello">Hello, my name is</div>
                 <div class="text-2">Tham Saleerueng</div>
-                <div class="text-3">And I'm <span class="typing"></span></div>
-                <p class="hero-sub">Computer Engineer turning ideas into production-grade mobile &amp; web applications — fleet, healthcare and delivery systems used by real businesses.</p>
+                <div class="text-3"><span data-i18n="hero.im">And I'm</span> <span class="typing"></span></div>
+                <p class="hero-sub" data-i18n="hero.sub">Computer Engineer turning ideas into production-grade mobile &amp; web applications — fleet, healthcare and delivery systems used by real businesses.</p>
                 <div class="hero-cta">
-                    <a href="#projects" class="btn btn-primary">View Projects</a>
-                    <a href="https://drive.google.com/file/d/1vXzqMaH1bTd5NzEN9vUZ5QQdXr8KkVMt/view?usp=share_link" class="btn btn-ghost">Download CV</a>
+                    <a href="#projects" class="btn btn-primary" data-i18n="hero.projects">View Projects</a>
+                    <a href="https://drive.google.com/file/d/1vXzqMaH1bTd5NzEN9vUZ5QQdXr8KkVMt/view?usp=share_link" class="btn btn-ghost" data-i18n="cv">Download CV</a>
                 </div>
                 <div class="hero-social">
                     <a href="https://github.com/tham9500" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
                     <a href="https://www.linkedin.com/in/tham-saleerueng-47b96b239/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="mailto:tham.sal@freewillfx.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="mailto:tham.sal@freewillfx.com" aria-label="Email" data-i18n="email@aria-label"><i class="fas fa-envelope"></i></a>
                 </div>
             </div>
         </div>
-        <a href="#about" class="scroll-hint" aria-label="Scroll down"><i class="fas fa-chevron-down"></i></a>
+        <a href="#about" class="scroll-hint" aria-label="Scroll down" data-i18n="hero.scroll@aria-label"><i class="fas fa-chevron-down"></i></a>
     </section>
 
     <!-- about section start -->
     <section class="about" id="about">
         <div class="max-width">
-            <h2 class="title">About me</h2>
+            <h2 class="title" data-i18n="about.title">About me</h2>
             <div class="about-content">
                 <div class="column left reveal">
                     <div class="photo-frame">
@@ -93,15 +95,15 @@
                     </div>
                 </div>
                 <div class="column right reveal">
-                    <div class="text">I'm Tham, a <span class="typing-2"></span></div>
-                    <p>I hold a B.Eng. in Computer Engineering (RMUTT) and a Master's in Data Engineering (KMUTNB). At Freewill FX I build production fleet systems — real-time GPS tracking, multi-camera video and driver-KPI platforms — spanning Flutter apps across Android, iOS and Android Box, Go services on MySQL and MongoDB, and even C firmware for RISC-V biometric devices. On the side I craft healthcare apps for physicians and nursing teams. I enjoy turning messy, real-world requirements into reliable, friendly software.</p>
+                    <div class="text"><span data-i18n="about.im">I'm Tham, a</span> <span class="typing-2"></span></div>
+                    <p data-i18n="about.body">I hold a B.Eng. in Computer Engineering (RMUTT) and a Master's in Data Engineering (KMUTNB). At Freewill FX I build production fleet systems — real-time GPS tracking, multi-camera video and driver-KPI platforms — spanning Flutter apps across Android, iOS and Android Box, Go services on MySQL and MongoDB, and even C firmware for RISC-V biometric devices. On the side I craft healthcare apps for physicians and nursing teams. I enjoy turning messy, real-world requirements into reliable, friendly software.</p>
                     <div class="about-stats">
-                        <div class="stat"><span class="num">5+</span><span class="lbl">Years building</span></div>
-                        <div class="stat"><span class="num">11+</span><span class="lbl">Shipped apps</span></div>
-                        <div class="stat"><span class="num">2</span><span class="lbl">Companies</span></div>
-                        <div class="stat"><span class="num">5</span><span class="lbl">Domains</span></div>
+                        <div class="stat"><span class="num">5+</span><span class="lbl" data-i18n="about.years">Years building</span></div>
+                        <div class="stat"><span class="num">11+</span><span class="lbl" data-i18n="about.apps">Shipped apps</span></div>
+                        <div class="stat"><span class="num">2</span><span class="lbl" data-i18n="about.companies">Companies</span></div>
+                        <div class="stat"><span class="num">5</span><span class="lbl" data-i18n="about.domains">Domains</span></div>
                     </div>
-                    <a href="https://drive.google.com/file/d/1vXzqMaH1bTd5NzEN9vUZ5QQdXr8KkVMt/view?usp=share_link" class="btn btn-primary">Download CV</a>
+                    <a href="https://drive.google.com/file/d/1vXzqMaH1bTd5NzEN9vUZ5QQdXr8KkVMt/view?usp=share_link" class="btn btn-primary" data-i18n="cv">Download CV</a>
                 </div>
             </div>
         </div>
@@ -110,21 +112,21 @@
     <!-- education section start -->
     <section class="education" id="education">
         <div class="max-width">
-            <h2 class="title">Education</h2>
+            <h2 class="title" data-i18n="nav.edu">Education</h2>
             <div class="edu-grid">
                 <article class="edu-card reveal">
                     <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
-                    <span class="edu-year">Master's · 2022</span>
+                    <span class="edu-year" data-i18n="edu.m.year">Master's · 2022</span>
                     <h3>Data Engineering</h3>
-                    <span class="edu-school">King Mongkut's University of Technology North Bangkok (KMUTNB)</span>
-                    <p>Master's study in data engineering — data pipelines, storage and processing for analytics-driven systems.</p>
+                    <span class="edu-school" data-i18n="edu.m.school">King Mongkut's University of Technology North Bangkok (KMUTNB)</span>
+                    <p data-i18n="edu.m.body">Master's study in data engineering — data pipelines, storage and processing for analytics-driven systems.</p>
                 </article>
                 <article class="edu-card reveal">
                     <div class="edu-icon"><i class="fas fa-laptop-code"></i></div>
-                    <span class="edu-year">Bachelor's · 2020</span>
-                    <h3>Computer Engineering</h3>
-                    <span class="edu-school">Rajamangala University of Technology Thanyaburi (RMUTT)</span>
-                    <p>Foundations in software, hardware and systems — where my interest in building real applications began.</p>
+                    <span class="edu-year" data-i18n="edu.b.year">Bachelor's · 2020</span>
+                    <h3 data-i18n="edu.b.name">Computer Engineering</h3>
+                    <span class="edu-school" data-i18n="edu.b.school">Rajamangala University of Technology Thanyaburi (RMUTT)</span>
+                    <p data-i18n="edu.b.body">Foundations in software, hardware and systems — where my interest in building real applications began.</p>
                 </article>
             </div>
         </div>
@@ -133,34 +135,34 @@
     <!-- services section start -->
     <section class="services" id="services">
         <div class="max-width">
-            <h2 class="title">What I Do</h2>
+            <h2 class="title" data-i18n="nav.serv">What I Do</h2>
             <div class="serv-content">
                 <div class="card reveal">
                     <div class="box">
                         <i class="fas fa-mobile-screen-button"></i>
-                        <div class="text">Application Design</div>
-                        <p>Designing mobile UI/UX that meets real user needs and stays friendly, clean and fast across iOS and Android.</p>
+                        <div class="text" data-i18n="serv.design">Application Design</div>
+                        <p data-i18n="serv.design.body">Designing mobile UI/UX that meets real user needs and stays friendly, clean and fast across iOS and Android.</p>
                     </div>
                 </div>
                 <div class="card reveal">
                     <div class="box">
                         <i class="fas fa-chart-line"></i>
-                        <div class="text">System Analysis</div>
-                        <p>Analyzing systems before building — mapping requirements into solutions that actually work and scale efficiently.</p>
+                        <div class="text" data-i18n="serv.analysis">System Analysis</div>
+                        <p data-i18n="serv.analysis.body">Analyzing systems before building — mapping requirements into solutions that actually work and scale efficiently.</p>
                     </div>
                 </div>
                 <div class="card reveal">
                     <div class="box">
                         <i class="fas fa-code"></i>
-                        <div class="text">App Development</div>
-                        <p>Building Flutter apps backed by Go &amp; Node.js APIs, working closely with design and product teams.</p>
+                        <div class="text" data-i18n="serv.app">App Development</div>
+                        <p data-i18n="serv.app.body">Building Flutter apps backed by Go &amp; Node.js APIs, working closely with design and product teams.</p>
                     </div>
                 </div>
                 <div class="card reveal">
                     <div class="box">
                         <i class="fas fa-server"></i>
-                        <div class="text">Backend Development</div>
-                        <p>Designing Go REST APIs backed by MySQL &amp; MongoDB — auth, event correlation and notification services, containerised with Docker and deployed to Kubernetes.</p>
+                        <div class="text" data-i18n="serv.backend">Backend Development</div>
+                        <p data-i18n="serv.backend.body">Designing Go REST APIs backed by MySQL &amp; MongoDB — auth, event correlation and notification services, containerised with Docker and deployed to Kubernetes.</p>
                     </div>
                 </div>
             </div>
@@ -170,64 +172,64 @@
     <!-- experience section start -->
     <section class="skills" id="skills">
         <div class="max-width">
-            <h2 class="title">Experience</h2>
+            <h2 class="title" data-i18n="nav.exp">Experience</h2>
             <div class="skills-content">
                 <div class="column left reveal">
-                    <h2>Career Timeline</h2>
+                    <h2 data-i18n="exp.timeline">Career Timeline</h2>
                     <div class="timeline">
                         <div class="tl-item">
-                            <span class="tl-date">2025 – Present</span>
-                            <h4>Freelance · Healthcare</h4>
-                            <span class="tl-role">Mobile Developer · Remote</span>
+                            <span class="tl-date" data-i18n="exp.health.date">2025 – Present</span>
+                            <h4 data-i18n="exp.health.name">Freelance · Healthcare</h4>
+                            <span class="tl-role" data-i18n="exp.health.role">Mobile Developer · Remote</span>
                             <ul>
-                                <li>Physician apps for Chulabhorn Hospital, Siriraj Salaya and Thammasat University Hospital — patient records, lab trends, e-prescriptions and medical-imaging review.</li>
-                                <li>Nursing Progress — bed management, nurse notes, duty rosters and PDF printing across mobile, web and desktop (Firestore + MongoDB).</li>
-                                <li>Nurse Duty Calendar — two-dimensional roster grid, shift-off requests, approval flow and real-time schedule sync.</li>
+                                <li data-i18n="exp.health.1">Physician apps for Chulabhorn Hospital, Siriraj Salaya and Thammasat University Hospital — patient records, lab trends, e-prescriptions and medical-imaging review.</li>
+                                <li data-i18n="exp.health.2">Nursing Progress — bed management, nurse notes, duty rosters and PDF printing across mobile, web and desktop (Firestore + MongoDB).</li>
+                                <li data-i18n="exp.health.3">Nurse Duty Calendar — two-dimensional roster grid, shift-off requests, approval flow and real-time schedule sync.</li>
                             </ul>
                         </div>
                         <div class="tl-item">
-                            <span class="tl-date">Jun 2023 – Present</span>
+                            <span class="tl-date" data-i18n="exp.ffx.date">Jun 2023 – Present</span>
                             <h4>Freewill FX Co., Ltd.</h4>
-                            <span class="tl-role">Software Engineer · Bangkok</span>
+                            <span class="tl-role" data-i18n="exp.ffx.role">Software Engineer · Bangkok</span>
                             <ul>
-                                <li>Built TERMINUS, the fleet-monitoring app — real-time GPS tracking with map clustering, route replay and a four-mode video system (live RTMP, DVR playback, SD-card download, multi-camera monitor).</li>
-                                <li>Driver KPI app + Go backend — KPI scoring, web-aligned trip cutting, BLE breathalyzer sync and an event appeal/declaration flow.</li>
-                                <li>Event Dashboard API in Go — event queries and notification topics, containerised with Docker and deployed to DigitalOcean Kubernetes.</li>
-                                <li>CTAD-100 biometric time &amp; attendance — Android app (Java, face + fingerprint) and RISC-V firmware (C) syncing over REST and WebSocket.</li>
-                                <li>Core Flutter work across Android, iOS and Android Box, shipped to the stores.</li>
+                                <li data-i18n="exp.ffx.1">Built TERMINUS, the fleet-monitoring app — real-time GPS tracking with map clustering, route replay and a four-mode video system (live RTMP, DVR playback, SD-card download, multi-camera monitor).</li>
+                                <li data-i18n="exp.ffx.2">Driver KPI app + Go backend — KPI scoring, web-aligned trip cutting, BLE breathalyzer sync and an event appeal/declaration flow.</li>
+                                <li data-i18n="exp.ffx.3">Event Dashboard API in Go — event queries and notification topics, containerised with Docker and deployed to DigitalOcean Kubernetes.</li>
+                                <li data-i18n="exp.ffx.4">CTAD-100 biometric time &amp; attendance — Android app (Java, face + fingerprint) and RISC-V firmware (C) syncing over REST and WebSocket.</li>
+                                <li data-i18n="exp.ffx.5">Core Flutter work across Android, iOS and Android Box, shipped to the stores.</li>
                             </ul>
                         </div>
                         <div class="tl-item">
-                            <span class="tl-date">May 2022 – Mar 2023</span>
+                            <span class="tl-date" data-i18n="exp.vs.date">May 2022 – Mar 2023</span>
                             <h4>Vansales Application Co., Ltd.</h4>
-                            <span class="tl-role">Fullstack Developer · Nonthaburi</span>
+                            <span class="tl-role" data-i18n="exp.vs.role">Fullstack Developer · Nonthaburi</span>
                             <ul>
-                                <li>SiPH Easy — physician app for Siriraj Piyamaharajkarun Hospital: patient lists (IPD / OPD / Plan OR), lab results, medications, vital-sign charts, X-ray viewer and phone orders (with Atos).</li>
-                                <li>Vansales app &amp; web — unit-sales management and route planning on iOS and Android.</li>
+                                <li data-i18n="exp.vs.1">SiPH Easy — physician app for Siriraj Piyamaharajkarun Hospital: patient lists (IPD / OPD / Plan OR), lab results, medications, vital-sign charts, X-ray viewer and phone orders (with Atos).</li>
+                                <li data-i18n="exp.vs.2">Vansales app &amp; web — unit-sales management and route planning on iOS and Android.</li>
                             </ul>
                         </div>
                         <div class="tl-item">
-                            <span class="tl-date">Dec 2021 – Mar 2022</span>
-                            <h4>Freelance</h4>
-                            <span class="tl-role">Frontend Developer · Pathum Thani</span>
+                            <span class="tl-date" data-i18n="exp.med.date">Dec 2021 – Mar 2022</span>
+                            <h4 data-i18n="exp.med.name">Freelance</h4>
+                            <span class="tl-role" data-i18n="exp.med.role">Frontend Developer · Pathum Thani</span>
                             <ul>
-                                <li>Node.js web application for a medical device management system.</li>
+                                <li data-i18n="exp.med.1">Node.js web application for a medical device management system.</li>
                             </ul>
                         </div>
                         <div class="tl-item">
-                            <span class="tl-date">Jun 2021 – Oct 2021</span>
+                            <span class="tl-date" data-i18n="exp.bw.date">Jun 2021 – Oct 2021</span>
                             <h4>Bluewind Solution Co., Ltd.</h4>
-                            <span class="tl-role">Frontend Developer (Internship) · Pathum Thani</span>
+                            <span class="tl-role" data-i18n="exp.bw.role">Frontend Developer (Internship) · Pathum Thani</span>
                             <ul>
-                                <li>Web application development and ERP system design.</li>
+                                <li data-i18n="exp.bw.1">Web application development and ERP system design.</li>
                             </ul>
                         </div>
                     </div>
                 </div>
                 <div class="column right reveal">
-                    <h2>My Tech Stack</h2>
+                    <h2 data-i18n="stack.title">My Tech Stack</h2>
                     <div class="stack-group">
-                        <h4>Programming Language</h4>
+                        <h4 data-i18n="stack.lang">Programming Language</h4>
                         <div class="badges">
                             <img src="https://img.shields.io/badge/Dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" loading="lazy" decoding="async">
                             <img src="https://img.shields.io/badge/Go-00ADD8.svg?style=for-the-badge&logo=Go&logoColor=white" alt="Go" loading="lazy" decoding="async">
@@ -241,7 +243,7 @@
                         </div>
                     </div>
                     <div class="stack-group">
-                        <h4>Framework &amp; Library</h4>
+                        <h4 data-i18n="stack.fw">Framework &amp; Library</h4>
                         <div class="badges">
                             <img src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white" alt="Flutter" loading="lazy" decoding="async">
                             <img src="https://img.shields.io/badge/GetX-8A2BE2.svg?style=for-the-badge&logo=flutter&logoColor=white" alt="GetX" loading="lazy" decoding="async">
@@ -253,7 +255,7 @@
                         </div>
                     </div>
                     <div class="stack-group">
-                        <h4>Database</h4>
+                        <h4 data-i18n="stack.db">Database</h4>
                         <div class="badges">
                             <img src="https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" loading="lazy" decoding="async">
                             <img src="https://img.shields.io/badge/MongoDB-47A248.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" loading="lazy" decoding="async">
@@ -263,7 +265,7 @@
                         </div>
                     </div>
                     <div class="stack-group">
-                        <h4>DevOps &amp; Infra</h4>
+                        <h4 data-i18n="stack.ops">DevOps &amp; Infra</h4>
                         <div class="badges">
                             <img src="https://img.shields.io/badge/Docker-2496ED.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" loading="lazy" decoding="async">
                             <img src="https://img.shields.io/badge/Kubernetes-326CE5.svg?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" loading="lazy" decoding="async">
@@ -285,7 +287,7 @@
                         </div>
                     </div>
                     <div class="stack-group">
-                        <h4>Tools</h4>
+                        <h4 data-i18n="stack.tools">Tools</h4>
                         <div class="badges">
                             <img src="https://img.shields.io/badge/VS_Code-007ACC.svg?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" loading="lazy" decoding="async">
                             <img src="https://img.shields.io/badge/Android_Studio-3DDC84.svg?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio" loading="lazy" decoding="async">
@@ -306,89 +308,89 @@
     <!-- projects section start -->
     <section class="projects" id="projects">
         <div class="max-width">
-            <h2 class="title">Projects</h2>
-            <p class="section-lead">Selected products I've designed and built — most are live in production today.</p>
+            <h2 class="title" data-i18n="nav.proj">Projects</h2>
+            <p class="section-lead" data-i18n="proj.lead">Selected products I've designed and built — most are live in production today.</p>
             <div class="proj-grid">
                 <article class="proj-card reveal">
-                    <div class="proj-logo"><img src="images/terminus.png" alt="TERMINUS logo" width="64" height="64" loading="lazy" decoding="async"></div>
+                    <div class="proj-logo"><img src="images/terminus.png" alt="TERMINUS logo" data-i18n="proj.terminus.logo@alt" width="64" height="64" loading="lazy" decoding="async"></div>
                     <h3>TERMINUS Fleet Management</h3>
-                    <p>Fleet-manager app for real-time vehicle tracking on Google Maps with marker clustering and route replay. Offline-cached push notifications (Isar) and a four-mode video system — live RTMP stream, DVR playback, SD-card download and multi-camera monitor. PIN + biometric lock; GPS certified by the Department of Land Transport.</p>
+                    <p data-i18n="proj.terminus">Fleet-manager app for real-time vehicle tracking on Google Maps with marker clustering and route replay. Offline-cached push notifications (Isar) and a four-mode video system — live RTMP stream, DVR playback, SD-card download and multi-camera monitor. PIN + biometric lock; GPS certified by the Department of Land Transport.</p>
                     <div class="proj-tags"><span>Flutter</span><span>GetX</span><span>Dio</span><span>Isar</span><span>WebSocket</span><span>Google Maps</span><span>Firebase</span></div>
                     <span class="proj-meta">Freewill FX · iOS / Android / Android Box</span>
                 </article>
                 <article class="proj-card proj-hidden">
-                    <div class="proj-logo"><img src="images/pcg.png" alt="True Delivery Tracker logo" width="64" height="64" loading="lazy" decoding="async"></div>
+                    <div class="proj-logo"><img src="images/pcg.png" alt="True Delivery Tracker logo" data-i18n="proj.tracker.logo@alt" width="64" height="64" loading="lazy" decoding="async"></div>
                     <h3>True Delivery Tracker</h3>
-                    <p>Delivery tracking for True Business — view live courier positions and the status of each shipping worksheet across the delivery operation.</p>
+                    <p data-i18n="proj.tracker">Delivery tracking for True Business — view live courier positions and the status of each shipping worksheet across the delivery operation.</p>
                     <div class="proj-tags"><span>Flutter</span><span>Realtime GPS</span><span>REST API</span></div>
                     <span class="proj-meta">Freewill FX · iOS / Android</span>
                 </article>
                 <article class="proj-card reveal">
-                    <div class="proj-logo"><img src="images/profile-8.png" alt="SiPH Easy logo" width="64" height="64" loading="lazy" decoding="async"></div>
+                    <div class="proj-logo"><img src="images/profile-8.png" alt="SiPH Easy logo" data-i18n="proj.siph.logo@alt" width="64" height="64" loading="lazy" decoding="async"></div>
                     <h3>SiPH Easy — Physician App</h3>
-                    <p>Clinical companion for physicians at Siriraj Piyamaharajkarun Hospital — patient lists across IPD, OPD, Plan Admit and Plan OR, with lab results, medication profiles, vital-sign charts, an X-ray image viewer, phone orders and critical-lab confirmations. Secured by AD login, SMS OTP, PIN and biometrics. Delivered with Atos.</p>
+                    <p data-i18n="proj.siph">Clinical companion for physicians at Siriraj Piyamaharajkarun Hospital — patient lists across IPD, OPD, Plan Admit and Plan OR, with lab results, medication profiles, vital-sign charts, an X-ray image viewer, phone orders and critical-lab confirmations. Secured by AD login, SMS OTP, PIN and biometrics. Delivered with Atos.</p>
                     <div class="proj-tags"><span>Flutter</span><span>Healthcare</span><span>Biometrics</span><span>Notifications</span></div>
                     <span class="proj-meta">Vansales App · iOS / Android</span>
                 </article>
                 <article class="proj-card proj-hidden">
-                    <div class="proj-logo"><img src="images/profile-7.png" alt="Vansales logo" width="64" height="64" loading="lazy" decoding="async"></div>
+                    <div class="proj-logo"><img src="images/profile-7.png" alt="Vansales logo" data-i18n="proj.vansales.logo@alt" width="64" height="64" loading="lazy" decoding="async"></div>
                     <h3>Vansales Application</h3>
-                    <p>Unit sales management system. Vansales helps field teams with route planning and on-the-road order capture, available on both iOS and Android.</p>
+                    <p data-i18n="proj.vansales">Unit sales management system. Vansales helps field teams with route planning and on-the-road order capture, available on both iOS and Android.</p>
                     <div class="proj-tags"><span>Flutter</span><span>Fullstack</span><span>Route Planning</span></div>
                     <span class="proj-meta">Vansales App · iOS / Android</span>
                 </article>
                 <article class="proj-card reveal">
                     <div class="proj-logo icon-logo"><i class="fas fa-truck-fast"></i></div>
                     <h3>Driver KPI App</h3>
-                    <p>Driver performance &amp; compliance app — daily KPI scores, trip history, policy-violation events, a BLE breathalyzer (alcohol) sync and an in-app appeal/declaration flow. Backed by a Go service correlating GPS, events and stops; auth via Firebase OTP + PIN + JWT.</p>
+                    <p data-i18n="proj.kpi">Driver performance &amp; compliance app — daily KPI scores, trip history, policy-violation events, a BLE breathalyzer (alcohol) sync and an in-app appeal/declaration flow. Backed by a Go service correlating GPS, events and stops; auth via Firebase OTP + PIN + JWT.</p>
                     <div class="proj-tags"><span>Flutter</span><span>Go</span><span>GetX</span><span>MySQL</span><span>MongoDB</span><span>BLE</span></div>
                     <span class="proj-meta">Freewill FX · Mobile + Backend</span>
                 </article>
                 <article class="proj-card reveal">
                     <div class="proj-logo icon-logo"><i class="fas fa-server"></i></div>
                     <h3>Event Dashboard API</h3>
-                    <p>Go REST API (Gorilla Mux) that queries and correlates vehicle events — powering notification topics and video-event matching across the fleet platform. MySQL master data + MongoDB events, shipped via Docker to DigitalOcean Kubernetes.</p>
+                    <p data-i18n="proj.event">Go REST API (Gorilla Mux) that queries and correlates vehicle events — powering notification topics and video-event matching across the fleet platform. MySQL master data + MongoDB events, shipped via Docker to DigitalOcean Kubernetes.</p>
                     <div class="proj-tags"><span>Go</span><span>MySQL</span><span>MongoDB</span><span>Docker</span><span>Kubernetes</span></div>
                     <span class="proj-meta">Freewill FX · Backend</span>
                 </article>
                 <article class="proj-card proj-hidden">
                     <div class="proj-logo icon-logo"><i class="fas fa-user-doctor"></i></div>
                     <h3>Hospital Physician Apps</h3>
-                    <p>Freelance clinical apps for doctors at Chulabhorn Hospital, Siriraj Salaya and Thammasat University Hospital — ward rounds, patient records, lab trends, e-prescriptions, vital-sign monitoring and medical-imaging review, with real-time critical alerts.</p>
+                    <p data-i18n="proj.hospital">Freelance clinical apps for doctors at Chulabhorn Hospital, Siriraj Salaya and Thammasat University Hospital — ward rounds, patient records, lab trends, e-prescriptions, vital-sign monitoring and medical-imaging review, with real-time critical alerts.</p>
                     <div class="proj-tags"><span>Flutter</span><span>Healthcare</span><span>REST API</span><span>Notifications</span></div>
-                    <span class="proj-meta">Freelance · iOS / Android</span>
+                    <span class="proj-meta" data-i18n="proj.hospital.meta">Freelance · iOS / Android</span>
                 </article>
                 <article class="proj-card proj-hidden">
                     <div class="proj-logo icon-logo"><i class="fas fa-notes-medical"></i></div>
                     <h3>Nursing Progress</h3>
-                    <p>Hospital app for nurses — bed management, nurse notes with edit-conflict handling, patient admission, duty rosters, ward feedback and PDF printing of notes and focus lists. Multi-platform Flutter (mobile, web, desktop) on Firebase Firestore, Realtime Database and MongoDB.</p>
+                    <p data-i18n="proj.nursing">Hospital app for nurses — bed management, nurse notes with edit-conflict handling, patient admission, duty rosters, ward feedback and PDF printing of notes and focus lists. Multi-platform Flutter (mobile, web, desktop) on Firebase Firestore, Realtime Database and MongoDB.</p>
                     <div class="proj-tags"><span>Flutter</span><span>GetX</span><span>Firestore</span><span>MongoDB</span><span>PDF</span></div>
-                    <span class="proj-meta">Freelance · Android / iOS / Web / Desktop</span>
+                    <span class="proj-meta" data-i18n="proj.nursing.meta">Freelance · Android / iOS / Web / Desktop</span>
                 </article>
                 <article class="proj-card reveal">
                     <div class="proj-logo icon-logo"><i class="fas fa-calendar-check"></i></div>
                     <h3>Nurse Duty Calendar</h3>
-                    <p>Nurse duty-scheduling app — a two-dimensional roster grid with frozen headers, shift-off requests, an admin approval flow and real-time schedule sync. Built with Flutter, GetX and Firestore, redesigned around a clean medical UI.</p>
+                    <p data-i18n="proj.calendar">Nurse duty-scheduling app — a two-dimensional roster grid with frozen headers, shift-off requests, an admin approval flow and real-time schedule sync. Built with Flutter, GetX and Firestore, redesigned around a clean medical UI.</p>
                     <div class="proj-tags"><span>Flutter</span><span>GetX</span><span>Firestore</span><span>Realtime Sync</span></div>
-                    <span class="proj-meta">Freelance · Android / iOS</span>
+                    <span class="proj-meta" data-i18n="proj.calendar.meta">Freelance · Android / iOS</span>
                 </article>
                 <article class="proj-card reveal">
                     <div class="proj-logo icon-logo"><i class="fas fa-fingerprint"></i></div>
                     <h3>CTAD-100 Attendance</h3>
-                    <p>Android biometric time-&amp;-attendance app — face recognition (HLK-AI-10 + ML Kit + TensorFlow Lite) and fingerprint (Suprema), with UVC camera, serial I/O and cloud sync over REST and WebSocket. Written in Java on SQLite.</p>
+                    <p data-i18n="proj.ctad">Android biometric time-&amp;-attendance app — face recognition (HLK-AI-10 + ML Kit + TensorFlow Lite) and fingerprint (Suprema), with UVC camera, serial I/O and cloud sync over REST and WebSocket. Written in Java on SQLite.</p>
                     <div class="proj-tags"><span>Android</span><span>Java</span><span>ML Kit</span><span>TensorFlow Lite</span><span>CameraX</span><span>WebSocket</span></div>
                     <span class="proj-meta">Freewill FX · Android Device</span>
                 </article>
                 <article class="proj-card proj-hidden">
                     <div class="proj-logo icon-logo"><i class="fas fa-microchip"></i></div>
                     <h3>CTAD-100 Firmware (CTFR)</h3>
-                    <p>Embedded firmware in C for the CTAD-100 device on RISC-V 64-bit (SG2002/CV181X). Drives face and fingerprint sensors over serial protocols, persists to SQLite and syncs with the cloud through REST and WebSocket commands.</p>
+                    <p data-i18n="proj.ctfr">Embedded firmware in C for the CTAD-100 device on RISC-V 64-bit (SG2002/CV181X). Drives face and fingerprint sensors over serial protocols, persists to SQLite and syncs with the cloud through REST and WebSocket commands.</p>
                     <div class="proj-tags"><span>C</span><span>RISC-V</span><span>Embedded</span><span>SQLite</span><span>WebSocket</span></div>
                     <span class="proj-meta">Freewill FX · Firmware</span>
                 </article>
             </div>
             <div class="proj-more-wrap">
-                <button class="btn btn-ghost proj-toggle" type="button" aria-expanded="false">Show all projects (+5)</button>
+                <button class="btn btn-ghost proj-toggle" type="button" aria-expanded="false"><span class="more" data-i18n="proj.more">Show all projects (+5)</span><span class="less" data-i18n="proj.less">Show less</span></button>
             </div>
         </div>
     </section>
@@ -396,57 +398,57 @@
     <!-- activity section start -->
     <section class="teams" id="teams">
         <div class="max-width">
-            <h2 class="title">Activity</h2>
+            <h2 class="title" data-i18n="nav.act">Activity</h2>
             <div class="carousel owl-carousel">
                 <div class="card">
                     <div class="box">
-                        <img src="images/profile-3.jpeg" alt="College graduation ceremony" width="130" height="130" loading="lazy" decoding="async">
-                        <div class="text">College Graduation</div>
-                        <p>College graduation ceremony to congratulate seniors who have graduated.</p>
+                        <img src="images/profile-3.jpeg" alt="College graduation ceremony" data-i18n="act.grad.alt@alt" width="130" height="130" loading="lazy" decoding="async">
+                        <div class="text" data-i18n="act.grad">College Graduation</div>
+                        <p data-i18n="act.grad.body">College graduation ceremony to congratulate seniors who have graduated.</p>
                     </div>
                 </div>
                 <a href="https://github.com/tham9500" target="_blank" class="card-link">
                     <div class="card">
                         <div class="box">
-                            <img src="images/profile-4.jpeg" alt="GitHub profile" width="130" height="130" loading="lazy" decoding="async">
+                            <img src="images/profile-4.jpeg" alt="GitHub profile" data-i18n="act.github.alt@alt" width="130" height="130" loading="lazy" decoding="async">
                             <div class="text">GitHub</div>
-                            <p>Follow my work and open-source experiments on GitHub.com</p>
+                            <p data-i18n="act.github.body">Follow my work and open-source experiments on GitHub.com</p>
                         </div>
                     </div>
                 </a>
                 <div class="card">
                     <div class="box">
-                        <img src="images/profile-5.jpeg" alt="Flutter and Dart development" width="130" height="130" loading="lazy" decoding="async">
+                        <img src="images/profile-5.jpeg" alt="Flutter and Dart development" data-i18n="act.flutter.alt@alt" width="130" height="130" loading="lazy" decoding="async">
                         <div class="text">Flutter &amp; Dart</div>
-                        <p>Building cross-platform mobile applications with Flutter.</p>
+                        <p data-i18n="act.flutter.body">Building cross-platform mobile applications with Flutter.</p>
                     </div>
                 </div>
                 <div class="card">
                     <div class="box">
-                        <img src="images/freewillfx.jpeg" alt="Freewill FX company logo" width="130" height="130" loading="lazy" decoding="async">
+                        <img src="images/freewillfx.jpeg" alt="Freewill FX company logo" data-i18n="act.ffx.alt@alt" width="130" height="130" loading="lazy" decoding="async">
                         <div class="text">Freewill FX Co., Ltd.</div>
-                        <p>Freewill FX helps people live better and businesses work smarter using mobile and wireless technologies.</p>
+                        <p data-i18n="act.ffx.body">Freewill FX helps people live better and businesses work smarter using mobile and wireless technologies.</p>
                     </div>
                 </div>
                 <div class="card">
                     <div class="box">
                         <div class="icon-circle"><img src="https://cdn.simpleicons.org/bitbucket/white" alt="Bitbucket" width="60" height="60" loading="lazy" decoding="async"></div>
                         <div class="text">Bitbucket</div>
-                        <p>Version control and CI/CD — building and shipping backend services through Bitbucket Pipelines.</p>
+                        <p data-i18n="act.bitbucket.body">Version control and CI/CD — building and shipping backend services through Bitbucket Pipelines.</p>
                     </div>
                 </div>
                 <div class="card">
                     <div class="box">
                         <div class="icon-circle"><img src="https://cdn.simpleicons.org/firebase/white" alt="Firebase" width="60" height="60" loading="lazy" decoding="async"></div>
                         <div class="text">Firebase</div>
-                        <p>Cloud Messaging, Analytics and Firestore powering push notifications and realtime data across mobile apps.</p>
+                        <p data-i18n="act.firebase.body">Cloud Messaging, Analytics and Firestore powering push notifications and realtime data across mobile apps.</p>
                     </div>
                 </div>
                 <div class="card">
                     <div class="box">
                         <div class="icon-circle"><img src="https://cdn.simpleicons.org/cisco/white" alt="Cisco" width="60" height="60" loading="lazy" decoding="async"></div>
                         <div class="text">Cisco</div>
-                        <p>Networking fundamentals — routing, switching and device configuration.</p>
+                        <p data-i18n="act.cisco.body">Networking fundamentals — routing, switching and device configuration.</p>
                     </div>
                 </div>
             </div>
@@ -458,9 +460,9 @@
         <div class="footer-social">
             <a href="https://github.com/tham9500" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
             <a href="https://www.linkedin.com/in/tham-saleerueng-47b96b239/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-            <a href="mailto:tham.sal@freewillfx.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            <a href="mailto:tham.sal@freewillfx.com" aria-label="Email" data-i18n="email@aria-label"><i class="fas fa-envelope"></i></a>
         </div>
-        <span>Designed &amp; built by <a href="#home">Tham Saleerueng</a> · &copy; 2026</span>
+        <span><span data-i18n="foot.by">Designed &amp; built by</span> <a href="#home">Tham Saleerueng</a> · &copy; 2026</span>
     </footer>
 </body>
 </html>
