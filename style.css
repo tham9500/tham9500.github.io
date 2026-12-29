@@ -207,6 +207,59 @@ section .title::before {
   width: 100%;
 }
 
+/* language toggle */
+.navbar .menu {
+  margin-left: auto;
+}
+.lang-toggle {
+  position: relative;
+  z-index: 999; /* stays above the open mobile menu */
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 72px;
+  height: 32px;
+  margin-left: 40px;
+  padding: 0 3px;
+  border: 1px solid var(--border);
+  border-radius: 50px;
+  background: var(--card);
+  color: var(--muted);
+  font: 600 12px/30px "Sora", sans-serif;
+  cursor: pointer;
+}
+.lang-toggle:hover {
+  border-color: rgba(139, 92, 246, 0.45);
+}
+.lang-toggle::before {
+  content: "";
+  position: absolute;
+  inset: 3px auto 3px 3px;
+  width: calc(50% - 3px);
+  border-radius: inherit;
+  background: #7c3aed;
+  outline: 1px solid transparent; /* high-contrast mode drops the background and shows this instead */
+  transition: transform 0.3s ease;
+}
+.lang-toggle::after {
+  content: "";
+  position: absolute;
+  inset: -9px 0; /* 48px touch target */
+}
+.lang-toggle span {
+  position: relative;
+}
+html[lang="en"] .lang-toggle span:first-child,
+html[lang="th"] .lang-toggle span:last-child {
+  color: #fff;
+}
+html[lang="th"] .lang-toggle::before {
+  transform: translateX(100%);
+}
+.lang-toggle:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
 /* menu btn styling */
 .menu-btn {
   color: #fff;
@@ -279,6 +332,9 @@ section .title::before {
   font-size: 25px;
   font-weight: 400;
   color: var(--muted);
+}
+html[lang="th"] .home .home-content .text-1 {
+  font-weight: 500; /* Sora has no 400, so English already renders at 500 */
 }
 .home .home-content .text-2 {
   font-size: clamp(46px, 8vw, 82px);
@@ -402,6 +458,10 @@ section .title::before {
   color: var(--muted);
   line-height: 1.8;
   text-align: justify;
+}
+/* Thai has no spaces between words: justify only stretches the few gaps there are */
+html[lang="th"] .about .about-content .right p {
+  text-align: start;
 }
 .about-stats {
   display: flex;
@@ -554,6 +614,9 @@ section .title::before {
   font-size: 21px;
   font-weight: 600;
   margin-bottom: 6px;
+}
+html[lang="th"] :is(.edu-card h3, .teams .card .text) {
+  line-height: 1.6; /* English and Thai titles sit side by side: same row height keeps the cards level */
 }
 .edu-school {
   display: block;
@@ -939,6 +1002,12 @@ footer span a {
 
 /* responsive media query start */
 @media (max-width: 1104px) {
+  .navbar .menu li a {
+    margin-left: 16px;
+  }
+  .lang-toggle {
+    margin-left: 24px;
+  }
   .photo-frame img {
     max-width: 300px;
   }
@@ -957,6 +1026,11 @@ footer span a {
   .menu-btn {
     display: block;
     z-index: 999;
+    width: 0.875em; /* bars and X differ in width; keeps the toggle still */
+    text-align: right;
+  }
+  .lang-toggle {
+    margin: 0 20px 0 auto;
   }
   .menu-btn i.active:before {
     content: "\f00d";
@@ -993,7 +1067,8 @@ footer span a {
   .about .about-content .right {
     width: 100%;
   }
-  .about .about-content .right p {
+  .about .about-content .right p,
+  html[lang="th"] .about .about-content .right p {
     text-align: center;
   }
   .about-stats {
@@ -1020,6 +1095,9 @@ footer span a {
   .btn {
     flex: 1;
     text-align: center;
+  }
+  html[lang="th"] .hero-cta .btn {
+    padding-inline: 16px;
   }
 }
 

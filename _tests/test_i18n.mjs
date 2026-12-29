@@ -30,5 +30,5 @@ for (const [key, th] of Object.entries(TH)) {
 // text that stays English on purpose
 const rest = html.replace(/<div class="proj-tags">.*?<\/div>/g, '').replace(/<button class="lang-toggle"[\s\S]*?<\/button>/, '')
   .replace(/<(\w+)\b[^>]*\sdata-i18n="[^"@]+"[^>]*>[^<]*<\/\1>/g, '').split(/<[^>]+>/).map((s) => s.trim()).filter(Boolean);
-assert.equal(labels, 11, 'descriptive aria-label/alt with data-i18n');
+assert.equal(labels, 12, 'descriptive aria-label/alt with data-i18n');
 assert.equal(rest.length, 39, 'text without data-i18n:\n' + rest.join('\n'));

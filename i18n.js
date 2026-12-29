@@ -3,6 +3,7 @@
  * Left in English on purpose: names of people, companies, products and technologies, and job titles.
  * After editing either file run: node _tests/test_i18n.mjs */
 const TH = {
+  "nav.lang": "EN / TH ภาษาไทย",
   // navbar, also used as section headings
   "nav.home": "หน้าแรก",
   "nav.about": "แนะนำตัว",
@@ -114,3 +115,31 @@ const TH = {
   // footer
   "foot.by": "ออกแบบและพัฒนาโดย",
 };
+
+const EN = {};
+const each = (fn) => document.querySelectorAll("[data-i18n]").forEach((el) => fn(el, ...el.dataset.i18n.split("@")));
+each((el, key, attr) => { EN[key] = attr ? el.getAttribute(attr) : el.textContent; }); // before Owl clones anything
+
+function setLang(lang) {
+  const dict = lang === "th" ? TH : EN;
+  document.documentElement.lang = lang;
+  each((el, key, attr) => {
+    const text = dict[key] ?? EN[key];
+    if (attr) el.setAttribute(attr, text); else el.textContent = text;
+  });
+  document.querySelector(".lang-toggle").setAttribute("aria-checked", lang === "th");
+  try { localStorage.setItem("portfolio_lang", lang); } catch (e) { /* storage blocked */ }
+}
+
+let saved = null;
+try { saved = localStorage.getItem("portfolio_lang"); } catch (e) { /* storage blocked */ }
+if (saved === "th") setLang("th");
+document.querySelector(".lang-toggle").addEventListener("click", () => {
+  // Text heights differ between languages: hold the text at mid-screen still.
+  // Not left to the browser: WebKit 27.2 reports overflow-anchor support but does not move the page.
+  const at = scrollY && [...document.querySelectorAll("section [data-i18n], footer [data-i18n]")]
+    .find((el) => el.offsetHeight && el.getBoundingClientRect().bottom > innerHeight / 2);
+  const top = at && at.getBoundingClientRect().top;
+  setLang(document.documentElement.lang === "th" ? "en" : "th");
+  if (at) scrollBy({ top: at.getBoundingClientRect().top - top, behavior: "instant" });
+});
