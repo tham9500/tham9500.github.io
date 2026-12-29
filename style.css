@@ -1,5 +1,5 @@
 /* import google fonts */
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Sora:wght@500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Sora:wght@500;600;700;800&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap");
 
 :root {
   --bg: #0a0a12;
@@ -33,7 +33,7 @@ html {
 body {
   background: var(--bg);
   color: var(--text);
-  font-family: "Poppins", sans-serif;
+  font-family: "Poppins", "IBM Plex Sans Thai", sans-serif;
   overflow-x: hidden;
 }
 
@@ -67,7 +67,7 @@ section .title {
   text-align: center;
   font-size: clamp(30px, 5vw, 44px);
   font-weight: 700;
-  font-family: "Sora", sans-serif;
+  font-family: "Sora", "IBM Plex Sans Thai", sans-serif;
   margin-bottom: 16px;
   padding-bottom: 22px;
   background: var(--grad);
@@ -151,7 +151,7 @@ section .title::before {
   width: 100%;
   z-index: 999;
   padding: 22px 0;
-  font-family: "Sora", sans-serif;
+  font-family: "Sora", "IBM Plex Sans Thai", sans-serif;
   transition: all 0.4s ease;
 }
 .navbar.sticky {
@@ -249,7 +249,7 @@ section .title::before {
   height: 100vh;
   min-height: 600px;
   color: #fff;
-  font-family: "Sora", sans-serif;
+  font-family: "Sora", "IBM Plex Sans Thai", sans-serif;
   overflow: hidden;
 }
 .hero-bg {
@@ -303,7 +303,7 @@ section .title::before {
   font-weight: 700;
 }
 .hero-sub {
-  font-family: "Poppins", sans-serif;
+  font-family: "Poppins", "IBM Plex Sans Thai", sans-serif;
   color: var(--muted);
   max-width: 560px;
   margin: 22px 0 8px;
@@ -390,7 +390,7 @@ section .title::before {
   font-size: 18px;
   font-weight: 600;
   margin-bottom: 14px;
-  font-family: "Sora", sans-serif;
+  font-family: "Sora", "IBM Plex Sans Thai", sans-serif;
 }
 .about .about-content .right .text span {
   background: var(--grad);
@@ -416,7 +416,7 @@ section .title::before {
 .about-stats .num {
   font-size: 34px;
   font-weight: 800;
-  font-family: "Sora", sans-serif;
+  font-family: "Sora", "IBM Plex Sans Thai", sans-serif;
   background: var(--grad);
   -webkit-background-clip: text;
   background-clip: text;
@@ -481,7 +481,7 @@ section .title::before {
   font-size: 22px;
   font-weight: 600;
   margin: 16px 0 10px;
-  font-family: "Sora", sans-serif;
+  font-family: "Sora", "IBM Plex Sans Thai", sans-serif;
 }
 .services .serv-content .card p {
   color: var(--muted);
@@ -550,7 +550,7 @@ section .title::before {
   margin-bottom: 10px;
 }
 .edu-card h3 {
-  font-family: "Sora", sans-serif;
+  font-family: "Sora", "IBM Plex Sans Thai", sans-serif;
   font-size: 21px;
   font-weight: 600;
   margin-bottom: 6px;
@@ -583,7 +583,7 @@ section .title::before {
   width: calc(50% - 25px);
 }
 .skills .skills-content h2 {
-  font-family: "Sora", sans-serif;
+  font-family: "Sora", "IBM Plex Sans Thai", sans-serif;
   font-size: 24px;
   margin-bottom: 28px;
 }
@@ -630,7 +630,7 @@ section .title::before {
 .tl-item h4 {
   font-size: 18px;
   font-weight: 600;
-  font-family: "Sora", sans-serif;
+  font-family: "Sora", "IBM Plex Sans Thai", sans-serif;
 }
 .tl-role {
   display: block;
@@ -757,7 +757,7 @@ section .title::before {
   color: #fff;
 }
 .proj-card h3 {
-  font-family: "Sora", sans-serif;
+  font-family: "Sora", "IBM Plex Sans Thai", sans-serif;
   font-size: 20px;
   font-weight: 600;
   margin-bottom: 10px;
@@ -839,7 +839,7 @@ section .title::before {
   font-size: 21px;
   font-weight: 600;
   margin: 18px 0 10px;
-  font-family: "Sora", sans-serif;
+  font-family: "Sora", "IBM Plex Sans Thai", sans-serif;
   color: var(--text);
 }
 .teams .carousel .card p {
@@ -904,7 +904,7 @@ footer {
   padding: 36px 23px;
   color: var(--muted);
   text-align: center;
-  font-family: "Poppins", sans-serif;
+  font-family: "Poppins", "IBM Plex Sans Thai", sans-serif;
 }
 .footer-social {
   display: flex;
@@ -983,6 +983,7 @@ footer span a {
     display: inline-block;
     margin: 18px 0;
     font-size: 24px;
+    line-height: 30px; /* Thai glyphs are taller; keeps the 7th link on a short phone */
   }
   .about .about-content {
     flex-direction: column;
