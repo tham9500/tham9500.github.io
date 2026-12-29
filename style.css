@@ -284,7 +284,8 @@ section .title::before {
   font-size: clamp(46px, 8vw, 82px);
   font-weight: 800;
   line-height: 1.05;
-  margin: 6px 0;
+  margin: 6px 0 calc(6px - 0.15em);
+  padding-bottom: 0.15em; /* background-clip: text paints only inside the box; room for the "g" */
   background: linear-gradient(135deg, #fff 35%, #c4b5fd 70%, #f9a8d4);
   -webkit-background-clip: text;
   background-clip: text;
