@@ -295,7 +295,7 @@ section .title::before {
   font-size: clamp(16px, 4vw, 32px);
   font-weight: 600;
 }
-.home .home-content .text-3 span {
+.home .home-content .text-3 span:not([data-i18n]) {
   background: var(--grad);
   -webkit-background-clip: text;
   background-clip: text;
@@ -392,7 +392,7 @@ section .title::before {
   margin-bottom: 14px;
   font-family: "Sora", "IBM Plex Sans Thai", sans-serif;
 }
-.about .about-content .right .text span {
+.about .about-content .right .text span:not([data-i18n]) {
   background: var(--grad);
   -webkit-background-clip: text;
   background-clip: text;
